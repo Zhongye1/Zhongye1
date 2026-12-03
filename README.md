@@ -8,9 +8,7 @@
 
 - 来自湖北，现居深圳
 
-- GZHU 27届 大数据专业 校招求职中 ⟶ [简历](./assets/前端简历_reconstructed_compressed.pdf)
-
-- Github https://github.com/zhongye1
+- GZHU 27届  <del>字节实习中</del> 校招求职 ⟶ [简历](./assets/前端简历_reconstructed_compressed.pdf)
 
 - 博客 https://blog.junce.net/
 
