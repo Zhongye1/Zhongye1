@@ -8,7 +8,7 @@
 
 - 来自湖北，现居深圳
 
-- GZHU 27届  <del>字节实习中</del> 校招求职 ⟶ [简历](./assets/前端简历_reconstructed_compressed.pdf)
+- GZHU 27届  <del>字节实习中</del> 校招求职: [简历](./assets/前端简历_reconstructed_compressed.pdf)
 
 - 博客 https://blog.junce.net/
 
